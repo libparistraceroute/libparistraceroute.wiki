@@ -1,7 +1,7 @@
 #summary Sidebar navigation text.
 
 *What is libparistraceroute ?*
-  * [Overview Overview]
+  * [Overview](Overview)
   * [Ideas Ideas page]
 
 *Installing paris-traceroute and libparistraceroute*
