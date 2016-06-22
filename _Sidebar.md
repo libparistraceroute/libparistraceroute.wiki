@@ -21,4 +21,4 @@
   * [Public website] (http://www.paris-traceroute.net/)
 
 *Groups*
-  * [Google group] (http://groups.google.com/group/paris-traceroute) ([paris-traceroute@googlegroups.com] (mailto:paris-traceroute@googlegroups.com) )
+  * [Google group] (http://groups.google.com/group/paris-traceroute) ([paris-traceroute@googlegroups.com] (mailto:paris-traceroute@googlegroups.com))
