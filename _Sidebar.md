@@ -1,26 +1,24 @@
-#summary Sidebar navigation text.
+# Index
 
 *What is libparistraceroute ?*
   * [Overview](Overview)
-  * [Ideas Ideas page]
+  * [Ideas page] (Ideas)
 
 *Installing paris-traceroute and libparistraceroute*
-  * [Installation Installation]
-  * [Fakeroute Tests with fakeroute]
+  * [Installation] (Installation)
+  * [Tests with fakeroute] (Fakeroute)
 
 *Developing libparistraceroute*
-  * [Makefile Makefile]
-  * [Git Git]
-  * [Guidelines Coding style]
-  * [Debugging Debugging]
-  * [Release Release process]
-  * [Packages Building packages]
-  * [Doxygen Documentation]
+  * [Makefile] (Makefile)
+  * [Git] (Git)
+  * [Coding style] (Guidelines)
+  * [Debugging] (Debugging)
+  * [Release process] (Release)
+  * [Building packages] (Packages)
+  * [Documentation] (Doxygen)
 
 *External links*
-  * [http://www.paris-traceroute.net/ The public website]
+  * [Public website] (http://www.paris-traceroute.net/)
 
 *Groups*
-  * [http://groups.google.com/group/paris-traceroute The Google Group] ([mailto:paris-traceroute@googlegroups.com paris-traceroute@googlegroups.com])
-
-[https://code.google.com/p/paris-traceroute/w/list All wiki pages]
+  * [Google group] (http://groups.google.com/group/paris-traceroute) ([paris-traceroute@googlegroups.com] (mailto:paris-traceroute@googlegroups.com) )
