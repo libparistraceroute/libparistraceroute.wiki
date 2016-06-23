@@ -7,7 +7,7 @@ Paris Traceroute is a fundamental upgrade to the standard Traceroute tool that e
 
 We invite you to visit the Paris Traceroute [public website](http://www.paris-traceroute.net/) for more information on Paris Traceroute, including academic papers that describe the principles behind the tool and that describe network measurements that reveal the extensive presence of multipath routing in the Internet.
 
-== Download the command-line Paris Traceroute tool ==
+## Download the command-line Paris Traceroute tool
 
 There is two existing implementation of Paris Traceroute:
   * the new implementation written in C and based on libparistraceroute (for further details, see its [ParisTracerouteMdaFutureFeatures current status] and the [Installation](Installation),
