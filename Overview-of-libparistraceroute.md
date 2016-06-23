@@ -1,4 +1,4 @@
-This is a technical overview of the library that is at the core of [Paris Traceroute development](http://code.google.com/p/paris-traceroute/). For a scientific introduction to Paris Traceroute, please visit the [http://www.paris-traceroute.net/ public website]. For ideas for development of the library, or for development that uses the library, please visit our [Ideas ideas page].
+This is a technical overview of the library that is at the core of [Paris Traceroute development](http://code.google.com/p/paris-traceroute/). For a scientific introduction to Paris Traceroute, please visit the [public website](http://www.paris-traceroute.net/ public website). For ideas for development of the library, or for development that uses the library, please visit our [[idea page||Ideas]].
 
 ## Introduction
 
@@ -34,4 +34,4 @@ Since an application might run several network probing algorithms at the same mo
 
 ## Characteristics of the library
 
-libparistraceroute is written in C and is made available under a New BSD licence. Development plans call for Python and Ruby bindings for the library and for the library to be packaged for common Linux distributions. Our [[Ideas||Ideas]] page describes directions for further developments.
+libparistraceroute is written in C and is made available under a New BSD licence. Development plans call for Python and Ruby bindings for the library and for the library to be packaged for common Linux distributions. Our [[idea page||Ideas]] describes directions for further developments.
