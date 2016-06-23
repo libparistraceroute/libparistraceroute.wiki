@@ -218,8 +218,7 @@ A set of function in order to develop easily distributed algorithm thanks to lib
   * Python programming
   * Development on Linux/UNIX
 
-
-= Metafields =
+# Metafields
 
 A metafield in an abstract field made of one ore more fields. For instance we would like to define a "flow_id" metafield made (in IPv4) of the well-known (src_ip, dst_ip, src_port, dst_port, protocol_id) tuple. 
 
@@ -230,7 +229,7 @@ _Tasks:_
   * Define some metafields (flow_id for IPv4/{UDP, TCP} etc.)
   * Tests
 
-= Probe tag customization =
+# Probe tag customization
 
 Each algorithm should be able to define where is written its probe tag (i.e. the part of the packet where we write an identifier). For instance, legacy traceroute encode its tag in the source port, whereas paris-traceroute encodes its tag
   * in the UDP (resp. TCP) checksum for IPv?/UDP (resp. IPv?/TCP) measurements
@@ -245,19 +244,15 @@ _Tasks:_
   * Enhance network layer.
   * Test with several algorithm instances using the same or different tag encoding.
 
+# Fix memory leaks
 
-= Fix memory leaks =
-
-Some instances are not properly freed in the current implementation of libparistraceroute, especially if an unexpected error or if the program is stopped abruptly. It especially concerns probe_t and packet_t instance which are duplicated as less as possible and pass layer by layer.
+Some instances are not properly freed in the current implementation of libparistraceroute. This provokes errors or if the program is stopped using ctrl c, which shouldn't occur. It especially concerns `probe_t` and `packet_t` instances which are duplicated as less as possible and pass layer by layer.
 
 We might require to count how many times such an object is referenced and adapt the corresponding free function.
 
-= Enhance event management =
+# Other directions
 
-The event management design is not yet stable in libparistraceroute. The prototype of our handlers and the way we create events may evolve and should be as simple as possible.
-
-= Other directions =
-
+  * simplify syntax related to event management in libparistraceroute,
   * allowing to share information between generators,
   * what if a reply matches several probe packets,
   * detect "rare" cases,
