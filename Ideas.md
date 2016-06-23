@@ -111,6 +111,38 @@ A set of useful algorithm modules (link query and node query for instance) that 
   * Familiarity with network measurement.
   * Development on Linux/UNIX
 
+### Metafields
+
+A metafield in an abstract field made of one ore more fields. For instance we would like to define a "flow_id" metafield made (in IPv4) of the well-known (src_ip, dst_ip, src_port, dst_port, protocol_id) tuple. 
+
+This could be also used to abstract in an algorithm (depending on the probe structure) where we write the tag (identifier) of a probe packet (see next section).
+
+_Tasks:_
+  * Finalize bits module
+  * Define some metafields (flow_id for IPv4/{UDP, TCP} etc.)
+  * Tests
+
+### Probe tag customization
+
+Each algorithm should be able to define where is written its probe tag (i.e. the part of the packet where we write an identifier). For instance, legacy traceroute encode its tag in the source port, whereas paris-traceroute encodes its tag
+  * in the UDP (resp. TCP) checksum for IPv?/UDP (resp. IPv?/TCP) measurements
+  * in the sequence number for IPv?/ICMPv? measurements
+
+The library should allow an algorithm to define where the tag is encoded (for now, the probe-tagging is hardcoded in the network layer and the tag is stored in the last checksum field).
+
+The network layer could store a tree where each node is related to a protocol and a branch of this tree corresponds to a protocol pattern (for instance IPv4/ICMP/UDP/ICMP). Therefore, we could store for each pattern a set of tags. This pattern could be announced to the algorithm by exposing a "probe_tag" metafield (see previous section).
+
+_Tasks:_
+  * Finalize metafields.
+  * Enhance network layer.
+  * Test with several algorithm instances using the same or different tag encoding.
+
+### Fix memory leaks
+
+Some instances are not properly freed in the current implementation of libparistraceroute. This provokes errors or if the program is stopped using ctrl c, which shouldn't occur. It especially concerns `probe_t` and `packet_t` instances which are duplicated as less as possible and pass layer by layer.
+
+We might require to count how many times such an object is referenced and adapt the corresponding free function.
+
 ## Provide Python and Ruby bindings
 
 *Brief description*
@@ -217,38 +249,6 @@ A set of function in order to develop easily distributed algorithm thanks to lib
 
   * Python programming
   * Development on Linux/UNIX
-
-# Metafields
-
-A metafield in an abstract field made of one ore more fields. For instance we would like to define a "flow_id" metafield made (in IPv4) of the well-known (src_ip, dst_ip, src_port, dst_port, protocol_id) tuple. 
-
-This could be also used to abstract in an algorithm (depending on the probe structure) where we write the tag (identifier) of a probe packet (see next section).
-
-_Tasks:_
-  * Finalize bits module
-  * Define some metafields (flow_id for IPv4/{UDP, TCP} etc.)
-  * Tests
-
-# Probe tag customization
-
-Each algorithm should be able to define where is written its probe tag (i.e. the part of the packet where we write an identifier). For instance, legacy traceroute encode its tag in the source port, whereas paris-traceroute encodes its tag
-  * in the UDP (resp. TCP) checksum for IPv?/UDP (resp. IPv?/TCP) measurements
-  * in the sequence number for IPv?/ICMPv? measurements
-
-The library should allow an algorithm to define where the tag is encoded (for now, the probe-tagging is hardcoded in the network layer and the tag is stored in the last checksum field).
-
-The network layer could store a tree where each node is related to a protocol and a branch of this tree corresponds to a protocol pattern (for instance IPv4/ICMP/UDP/ICMP). Therefore, we could store for each pattern a set of tags. This pattern could be announced to the algorithm by exposing a "probe_tag" metafield (see previous section).
-
-_Tasks:_
-  * Finalize metafields.
-  * Enhance network layer.
-  * Test with several algorithm instances using the same or different tag encoding.
-
-# Fix memory leaks
-
-Some instances are not properly freed in the current implementation of libparistraceroute. This provokes errors or if the program is stopped using ctrl c, which shouldn't occur. It especially concerns `probe_t` and `packet_t` instances which are duplicated as less as possible and pass layer by layer.
-
-We might require to count how many times such an object is referenced and adapt the corresponding free function.
 
 # Other directions
 
