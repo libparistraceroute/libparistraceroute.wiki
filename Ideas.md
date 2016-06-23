@@ -76,7 +76,6 @@ Tasks:
 
 *Expected results*
 
-* User should be able to run program built on top of libparistraceroute if raw socket are not needed. 
 * Support of TCP in paris-traceroute.
 
 *Knowledge prerequisite*
@@ -84,6 +83,16 @@ Tasks:
   * C programming
   * Familiarity with socket programming.
   * Development on Linux/UNIX
+
+### Avoid root privileges when this is possible
+
+*Brief description*
+
+Today `paris-traceroute` and `paris-ping` rely on raw socket, which forces to run these programs as root. This is due to the way the packet are tagged to match a probe packet with its corresponding packet reply (see [Checksum](Checksum)). However, if we can set the payload we can predict its checksum and take advantage of this when the payload is not useful to perform the measurement (see [here](https://github.com/libparistraceroute/libparistraceroute/wiki/Checksum#idea-1)).
+
+*Expected results*
+
+* A non root user should be able to run `paris-traceroute` and `paris-ping`.
 
 ### Development of algorithm modules
 
