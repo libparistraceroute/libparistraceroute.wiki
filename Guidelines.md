@@ -1,3 +1,6 @@
+Short version: please respect the formatting that you can observe in the library.
+Long version: this page lists the conventions adopted in the library.
+
 # Formatting
 
 Please do not use tabs, only spaces (4 spaces per tab):
@@ -23,11 +26,11 @@ se textwidth=78
       * No space after ')' excepts if followed by '{'
     * ',' and ';'
       * No space before ',', one space after.
+    * '{' and '}': see "indentation" paragraph.
     * ':'
       * Labels: no space before, no space afetr
       * Ternary statement:
-    * '{' and '}': see "indentation" paragraph.
-
+    
 ```C
 min = x < y ? x : y;
 ```
