@@ -26,7 +26,7 @@ yum install -y autoconf git make libtool libc6-dev
 mkdir ~/git
 cd ~/git
 git clone https://github.com/libparistraceroute/libparistraceroute.git
-cd paris-traceroute.libparistraceroute/libparistraceroute
+cd ~/git/libparistraceroute
 ```
 
 3) Compile the sources:
@@ -45,7 +45,7 @@ make install
 
 ## With packages
 
-You can install libparistraceroute and several binaries based on libparistraceroute (including paris-traceroute) thanks to dedicated packages. There are two packages listed in those repositories.
+You can install libparistraceroute and several binaries based on libparistraceroute (including paris-traceroute) thanks to dedicated packages. Two packages are currently available:
 * _libparistraceroute_ is just the libparistraceroute library.
 * _paris-traceroute_ contains both the library and the paris-traceroute binary that uses it.
 
