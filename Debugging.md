@@ -58,22 +58,22 @@ Breakpoint 1, mda_handler (loop=0x605f50, event=0x607a40, pdata=0x605540,
 
 *Alternative solution:*
 
-  1) Place a breakpoint on the "main" function
-  2) Run the program (r ...)
-  3) Once the breakpoint is reached, the symbols provided by the library are loaded. You can now place your breakpoint (b ...) on any function of the library and continue (c).
+  1. Place a breakpoint on the `main` function
+  2. Run the program (`r ...`)
+  3. Once the breakpoint is reached, the symbols provided by the library are loaded. You can now place your breakpoint (`b ...`) on any function of the library and continue (c).
 
 ## "Skipped" instructions and "optimized out"
 
 *Problem(s):*
 
   * Some instructions seems to be skipped,
-  * When displaying a variable, gdb prints an "optimized out" message
+  * When displaying a variable, `gdb` prints an "optimized out" message
 
 *Solution:*
 
-This is probably due to the "-O2" flag passed to gcc.
+This is probably due to the `-O2` flag passed to `gcc`.
 
-  1. Remove this CFLAGS from the appropriate Makefile(s) (e.g libparistraceroute/Makefile, libparistraceroute/paris-traceroute/Makefile).
+  1. Remove this `CFLAGS` from the appropriate Makefile(s) (e.g `libparistraceroute/Makefile`, `libparistraceroute/paris-traceroute/Makefile`).
   2. Recompile the project, and re-run `gdb`.
 
 ```
