@@ -1,7 +1,5 @@
 This page presents the process that must be followed to build a release of of libparistraceroute.
 
-# Steps
-
  * Bump the version number:
    1. in `configure.ac`
    2. in the `.spec` files in `packages/rpm/SPECS/`
