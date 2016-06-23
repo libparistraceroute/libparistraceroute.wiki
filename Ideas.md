@@ -136,11 +136,6 @@ Python and/or ruby bindings.
   * python/ruby programming
   * Development on Linux/UNIX
 
-*Mentors*
-
-  * [http://code.google.com/u/102658521840620528565/ Jordan Augé] (UPMC Sorbonne Universités)
-  * [https://code.google.com/u/marcolivier.buob/ Marc-Olivier Buob] (UPMC Sorbonne Universités)
-
 ## Packaging libparistraceroute
 
 *Brief description*
@@ -157,23 +152,18 @@ A backward-compatible traceroute tool using libparistraceroute and the correspon
   * Development on Linux/UNIX
   * Basic knowledge of Linux packaging tools (APT and RPM).
 
-*Mentors*
-
-  * [http://code.google.com/u/102658521840620528565/ Jordan Augé] (UPMC Sorbonne Universités)
-  * [https://code.google.com/u/marcolivier.buob/ Marc-Olivier Buob] (UPMC Sorbonne Universités)
-
 ## Implementation of network measurement tools and algorithms
 
 *Brief description*
 
 There are several existing network measurement tools that are highly used but that do not yet benefit from the advancements of Paris Traceroute:
-  * [http://inl.info.ucl.ac.be/tutorials/doubletree-way-reduce-redundancy-tracero Doubletree]
-  * [http://www.cs.washington.edu/research/networking/astronomy/reverse-traceroute.html Reverse Traceroute ]
-  * [http://www.caida.org/tools/measurement/midar/ MIDAR]
-  * [http://www.caida.org/tools/measurement/motu/ Motu]
-  * [http://www.caida.org/tools/measurement/iffinder/ iffinder]
-  * [http://www.caida.org/tools/measurement/kapar/ kapar]
-  * [http://www.wand.net.nz/scamper scamper]
+  * [Doubletree](http://inl.info.ucl.ac.be/tutorials/doubletree-way-reduce-redundancy-tracero)
+  * [Reverse Traceroute](http://www.cs.washington.edu/research/networking/astronomy/reverse-traceroute.html)
+  * [MIDAR](http://www.caida.org/tools/measurement/midar/)
+  * [Motu](http://www.caida.org/tools/measurement/motu/)
+  * [iffinder](http://www.caida.org/tools/measurement/iffinder/)
+  * [kapar](http://www.caida.org/tools/measurement/kapar/)
+  * [scamper](http://www.wand.net.nz/scamper)
   * ...
 
 The idea is to choose any one of these tools and to incorporate libparistraceroute, either into the existing tool or by reimplementing the tool, as appropriate.
