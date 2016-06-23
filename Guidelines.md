@@ -173,7 +173,7 @@ if (i > 0)
 
   * Lock headers
 
-```
+```C
 #ifndef FOO_H
 #define FOO_H
 
