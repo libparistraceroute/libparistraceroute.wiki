@@ -143,7 +143,7 @@ void foo() {
 
  * As a base rule, the left curly brace goes on the same line as the start of the statement. Example:
 
-```
+```C
 void my_function() {
     int i;
     for (i = 0; i < 10; ++i) {
@@ -154,7 +154,7 @@ void my_function() {
 
  * Use curly braces even when the body of a conditional statement contains only one line. Or write the body in the same line of the conditional statement.
 
-```
+```C
 // OK
 if (i > 0) printf("%d\n", i);
 
@@ -190,7 +190,7 @@ typedef struct {
 
   * Control memory allocations
 
-```
+```C
 foo_t * foo_create()
 {
     foo_t * foo;
@@ -223,7 +223,7 @@ void foo_free(foo_t * foo) {
 
 Please comment your code in the headers:
 
-```
+```C
 typedef struct {
   int my_field1; /**< Comment about my_field1 */
   int my_field2; /**< Comment about my_field2 */
