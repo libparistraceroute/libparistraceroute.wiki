@@ -17,6 +17,10 @@
   * [Building packages] (Packages)
   * [Documentation] (Doxygen)
 
+*Deep in libparistraceroute*
+  * [MDA] (MDA)
+  * [Checksum] (Checksum)
+
 *External links*
   * [Public website] (http://www.paris-traceroute.net/)
 
