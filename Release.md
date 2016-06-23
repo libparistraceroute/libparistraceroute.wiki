@@ -1,6 +1,4 @@
-#summary Information about the release process.
-
-This page collects some notes about the release process we are adopting for future versions of libparistraceroute.
+This page presents the process that must be followed to build a release of of libparistraceroute.
 
 # Steps
 
