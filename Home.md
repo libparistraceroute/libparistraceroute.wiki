@@ -17,7 +17,7 @@ You are *strongly* encouraged to use the C implementation if its status fits you
 
 ## Join the Paris Traceroute development team
 
-Many network measurement projects are interested in integrating Paris Traceroute's capabilities into their tools. To make this possible, we have taken the monolithic command-line version of Paris Traceroute, written in C++, and refactored it into a highly modular library, libparistraceroute, written in C. At the time of this writing (April 2013), the library is functional but many features remain to be added.
+Many network measurement projects are interested in integrating Paris Traceroute's capabilities into their tools. To make this possible, we have taken the monolithic command-line version of Paris Traceroute, written in C++, and refactored it into a highly modular library, libparistraceroute, written in C. At the time, the library is functional but many features remain to be added.
 
 We welcome people who are enthusiastic about free, open source code development in general and network measurements in particular.
 
