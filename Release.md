@@ -11,9 +11,4 @@ git tag v0.9
 git push --tags
 ```
 
- * Build packages (see the appropriate section for more details)
-
-Currently only rpm packages are fully supported and tested:
-```
-make rpm
-```
+ * [Build the packages](https://github.com/libparistraceroute/libparistraceroute/wiki/Packages)
