@@ -50,7 +50,7 @@ Scope:
   * No global variable.
   * `static` variables should be used *only* if they store shared information between the different algorithm instances using libparistraceroute (for example to perform caching or to store "global" information)
 
-= #include =
+# `#include`
 
   * Use `#include <...>` and `#include "..."` according to the following conventions:
 
@@ -114,15 +114,15 @@ typedef enum {
 ```
 
 
-== Functions ==
+## Functions
 
  * Functions which are not static must be prefixed with the filename related to. For example the function `set_buffer` in `probe.c` should be named `probe_set_buffer`.
  * Each `foo` structure of libparistraceroute should propose a `foo_create` (think constructor), `foo_free` (think destructor), and `foo_dump` (print to standard output) function. `foo_free` and `foo_dump` should respect the prototype defined in `common.h`.
  * A structure  may provide getters (`foo_get_...`) and setters (`foo_set_...`) which must not allocate nor release memory. If your function retrieve a value and must allocate a "bar" instance, you should name it `foo_create_bar_...`.
 
-= Indentation =
+# Indentation
 
-== Declarations ==
+## Declarations
 
  * Declare variables at the beginning of the function.
  * Pass a line between the variable declarations and the rest of the function.
@@ -139,7 +139,7 @@ void foo() {
 }
 ```
 
-== Algorithm ==
+## Algorithm
 
  * As a base rule, the left curly brace goes on the same line as the start of the statement. Example:
 
@@ -168,8 +168,7 @@ if (i > 0)
     printf("%d\n", i);
 ```
 
-= Code style =
-
+# Coding style
 
   * Lock headers
 
@@ -219,7 +218,7 @@ void foo_free(foo_t * foo) {
 }
 ```
 
-= Documentation =
+# Documentation
 
 Please comment your code in the headers:
 
