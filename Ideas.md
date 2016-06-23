@@ -1,28 +1,16 @@
 The Paris Traceroute library, libparistraceroute, provides a convenient framework on which to build packet probes and measurement algorithms. Experimenters can easily implement active measurement tools based on ping or traceroute style network probes using the library. If you would like to have an impact on the world of network measurements, please consider joining us to work on any of the projects described below.
 
-Contents of this page (the numbering is a continuation from the [M-Lab GSoC ideas page](http://measurementlab.net/gsoc_2012)):
+The ideas gathered in this page are a continuation from the [M-Lab GSoC ideas page](http://measurementlab.net/gsoc_2012)) and list relevant directions to improve this project.
+
+If you are interested in contributing to this project, contact us by email.
+* Jordan Augé (firstname.lastname@free.fr)
+* Marc-Olivier Buob (firstname.lastname@nokia.com)
 
 ## Development of the library core
 
 The libparistraceroute library is organized into a core and a set of modules. For a high level picture of how the library is organized, please see the [Overview] section. The first set of ideas concerns the core.
 
-### Complete the core
-
-*Brief description*
-
-The central development task, on which all other tasks are based, is to complete the development of the core. While it is already well advanced, work is still required to polish the base functionalities and tidy up the interface that the library offers to its users. 
-
-*Expected results*
-
-A first release of libparistraceroute
-
-*Knowledge prerequisite*
-
-  * C programming
-  * Development on Linux/UNIX
-  * Basic knowledge of active network measurements
-
-### (Build probes according to a set of constraints
+### Build probes according to a set of constraints
 
 *Brief description*
 
@@ -30,7 +18,7 @@ At present, the library offers a simple abstraction through which probe packets 
 
 For instance, suppose that we detect a load balancing router during a traceroute measurement (as indicated by an interface followed by several successor interfaces encountered during a trace towards a target destination). The router could be a per-flow load balancer, a per-packet load balancer, or a per-destination load balancer. In order to know whether a node corresponds to a per-packet load balancer, we must forge a set of probes belong to the same flow (same source IP, destination IP, source port, destination port and protocol). The constraints on these probes could be modeled using predicates.
 
-There are several other applications that could be implemented thanks to predicates. A port scanning application is one example.
+There are several other applications that could be implemented thanks to predicates, for instance port scanning application like `nmap`.
 
 *Expected results*
 
@@ -46,7 +34,7 @@ A set of functions that allow to design easily any probe packet as easily as pos
 
 *Brief description*
 
-The library currently sends a packet immediately after it has been forged. We would like to be able to assign a precise sending time to each packet. Goals include allowing the sending of packets according to a given delay distribution, or allowing an application to replace the simple FIFO queue that is used for sending packets with a more complex scheduler. The mechanism could integrate a rate limiting process that would protect the user and the network by capping the amount of traffic being sent (during a time slot, towards a destination, etc.).
+The library currently sends a packet immediately after it has been forged. We would like to be able to assign a precise sending time to each packet. Goals include allowing the sending of packets according to a given delay distribution, or allowing an application to replace the simple FIFO queue that is used for sending packets with a more complex scheduler. The mechanism could integrate a rate limiting process that would protect the user and the network by capping the amount of traffic being sent (during a time slot, towards a destination, etc.). A rough implementation already exists, but could be improved.
 
 *Expected results*
 
@@ -78,15 +66,16 @@ A thread-safe design of the library.
 
 The organization of libparistraceroute around a set of modules, each one for an independent aspect, such as a protocol or an algorithm, makes the library highly flexible. The following are ideas for enlarging the scope of the library by bringing in new protocols and functionalities.
 
-### Development of protocol modules
+### Improve socket management
 
 *Brief description*
 
-Through a protocol module, the library both crafts packets from a probe description, and determines which sent probe corresponds to a received probe reply. Currently, the library has IPv4, UDP, and ICMP modules, which together allow for the sending of UDP traceroute probes and the parsing of the corresponding ICMP replies. The idea is to develop modules that support IPv6, and/or TCP, which is more complex to handle.
+Today, the library only manages raw sockets which forces to run program built on top of libparistraceroute to be run as root. Moreover, this hardens the design of programs requiring to establish a TCP connection. Ideally, the library should be able to create socket opportunistically requiring minimal grants.
 
 *Expected results*
 
-Support of IPv6 and TCP in libparistraceroute.
+* User should be able to run program built on top of libparistraceroute if raw socket are not needed. 
+* Support of TCP in paris-traceroute.
 
 *Knowledge prerequisite*
 
