@@ -81,7 +81,6 @@ Tasks:
 *Knowledge prerequisite*
 
   * C programming
-  * Familiarity with socket programming.
   * Development on Linux/UNIX
 
 ### Avoid root privileges when this is possible
@@ -93,6 +92,11 @@ Today `paris-traceroute` and `paris-ping` rely on raw socket, which forces to ru
 *Expected results*
 
 * A non root user should be able to run `paris-traceroute` and `paris-ping`.
+
+*Knowledge prerequisite*
+
+  * C programming
+  * Development on Linux/UNIX
 
 ### Development of algorithm modules
 
