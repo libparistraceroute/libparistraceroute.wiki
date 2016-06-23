@@ -156,6 +156,16 @@ Some instances are not properly freed in the current implementation of libparist
 
 We might require to count how many times such an object is referenced and adapt the corresponding free function.
 
+## Documentation
+
+*Brief description*
+
+The documentation could be improved and indicates which option of the legacy `paris-traceroute` and `ping` tools are supported in the new implementation of `paris-traceroute` and `paris-ping` and their meaning/usage.
+
+Options supported are listed here:
+* paris-traceroute: [1](https://code.google.com/p/paris-traceroute/wiki/ParisTraceroutePhase2) [2](https://code.google.com/p/paris-traceroute/wiki/ParisTraceroutePhase3) [3](https://code.google.com/p/paris-traceroute/wiki/ParisTraceroutePhase4)
+* [paris-ping](https://code.google.com/p/paris-traceroute/wiki/Ping)
+
 ## Provide Python and Ruby bindings
 
 *Brief description*
