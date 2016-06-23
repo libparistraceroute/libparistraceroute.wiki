@@ -73,9 +73,10 @@ Breakpoint 1, mda_handler (loop=0x605f50, event=0x607a40, pdata=0x605540,
 
 This is probably due to the "-O2" flag passed to gcc.
 
-  1. Remove this CFLAGS from the appropriate Makefile(s) (e.g libparistraceroute/Makefile, libparistraceroute/paris-traceroute/Makefile)
-  2. Recompile the project, and re-run gdb
+  1. Remove this CFLAGS from the appropriate Makefile(s) (e.g libparistraceroute/Makefile, libparistraceroute/paris-traceroute/Makefile).
+  2. Recompile the project, and re-run `gdb`.
 
 ```
 make clean all install
+libtool --mode=execute gdb ./paris-traceroute/paris-traceroute
 ```
