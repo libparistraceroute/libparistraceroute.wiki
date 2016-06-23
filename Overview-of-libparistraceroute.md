@@ -1,10 +1,10 @@
-This is a technical overview of the library that is at the core of [http://code.google.com/p/paris-traceroute/ Paris Traceroute development]. For a scientific introduction to Paris Traceroute, please visit the [http://www.paris-traceroute.net/ public website]. For ideas for development of the library, or for development that uses the library, please visit our [Ideas ideas page].
+This is a technical overview of the library that is at the core of [Paris Traceroute development](http://code.google.com/p/paris-traceroute/). For a scientific introduction to Paris Traceroute, please visit the [http://www.paris-traceroute.net/ public website]. For ideas for development of the library, or for development that uses the library, please visit our [Ideas ideas page].
 
 ## Introduction
 
 libparistraceroute is more than simply the basis for the Paris Traceroute command-line tool. It is a general purpose library for any network measurement application that works in the style of traceroute or ping: sending probe packets and associating response packets with the initial probes. What gives libparistraceroute its "Paris Traceroute DNA" is the manner in which it handles flow identifiers, ensuring that probe packets follow the same path through the network in the face of per-destination and per-flow load balancing routers.
 
-The library offers users the possibility to interact with it at various level of abstraction, from the low level basic packet crafting level, to a high level set of ready-to-use special purpose algorithms. For example, a tool that simply needs to trace a path towards a destination while taking into account load balancers will be able to request this information directly, while a tool that has more sophisticated needs will deploy its own algorithms on top of lower level library functionalities.
+The library offers users the possibility to interact with it at various level of abstraction, from the low level basic packet crafting level, to a high level set of ready-to-use special purpose algorithms. For example, a tool that simply needs to trace a path towards a destination while taking into account load-balancers will be able to request this information directly, while a tool that has more sophisticated needs will deploy its own algorithms on top of lower level library functionalities.
 
 ## Three levels of abstraction
 
@@ -14,13 +14,13 @@ libparistraceroute is split into three layers, as detailed below. Each one addre
 
 This top layer provides high-level primitives for network measurement. These primitives provide information for at the graph level (nodes, link, paths) while concealing underlying aspects (network protocol, etc.).
 
-[http://content.lip6.fr/latapy/Radar/Programs/README.tracetree tracetree] is an example of the sort of tool that could be deployed on top of this layer. It conducts traceroute-like probes, but backwards, starting at the destination and sending successive probes over ever shorter distances. It is designed to trace towards large numbers of destinations in this fashion, and the backwards tracing stops when it encounters interfaces that it has already seen. By so doing, it avoids redundancy. The end result is a tree of traces, rooted at the source, with the leaves at the destinations. 
+[Tracetree](http://content.lip6.fr/latapy/Radar/Programs/README.tracetree tracetree) is an example of the sort of tool that could be deployed on top of this layer. It conducts traceroute-like probes, but backwards, starting at the destination and sending successive probes over ever shorter distances. It is designed to trace towards large numbers of destinations in this fashion, and the backwards tracing stops when it encounters interfaces that it has already seen. By so doing, it avoids redundancy. The end result is a tree of traces, rooted at the source, with the leaves at the destinations. 
 
 Note that tracetree does not need to focus on the ways in which probe packets are forged. For its algorithm, the useful primitives are a query that estimates the path length toward a given destination, to begin probing, and a query that returns the identity of the interface revealed by probing towards a given destination with a given hop count.
 
 ### Probe and network layer
 
-This middle layer provides a set of functions and structures that allow an application to easily build a wide variety of probe packets. The motivation for this layer is similar to that of [http://www.secdev.org/projects/scapy/ Scapy]: we cannot tell ahead of time which kinds of probes a developer might need to generate.
+This middle layer provides a set of functions and structures that allow an application to easily build a wide variety of probe packets. The motivation for this layer is similar to that of [Scapy](http://www.secdev.org/projects/scapy/ Scapy): we cannot tell ahead of time which kinds of probes a developer might need to generate.
 
 This layer forges probes by combining different pre-defined protocol headers (for example IPv4, TCP, ICMP, and UDP headers), along with a payload. There is a dedicated module for each protocol that it supports. The library is also architected in such a way that a developer may easily incorporate custom modules.
 
@@ -34,4 +34,4 @@ Since an application might run several network probing algorithms at the same mo
 
 ## Characteristics of the library
 
-libparistraceroute is written in C and is made available under a New BSD licence. Development plans call for Python and Ruby bindings for the library and for the library to be packaged for common Linux distributions. Our [Ideas ideas page] describes directions for further development.
+libparistraceroute is written in C and is made available under a New BSD licence. Development plans call for Python and Ruby bindings for the library and for the library to be packaged for common Linux distributions. Our [[Ideas||Ideas]] page describes directions for further developments.
