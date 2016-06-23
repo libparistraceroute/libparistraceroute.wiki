@@ -1,3 +1,48 @@
+It is recommanded to use the git install to get the latest stable version of the project.
+
+# Installation
+## With git
+
+1) Install needed packages
+
+  * Debian: run the following commands as root:
+
+```
+aptitude update
+aptitude safe-upgrade
+aptitude install autoconf git make libtool libc6-dev
+```
+
+  * Fedora: run the following commands as root:
+
+```
+yum update
+yum install -y autoconf git make libtool libc6-dev
+```
+
+2) Get the sources:
+
+```
+mkdir ~/git
+cd ~/git
+git clone https://github.com/libparistraceroute/libparistraceroute.git
+cd paris-traceroute.libparistraceroute/libparistraceroute
+```
+
+3) Compile the sources:
+
+```
+./autogen.sh
+./configure
+make
+```
+
+4) To install the library, run the following command as root:
+
+```
+make install
+```
+
 ## With packages
 
 You can install libparistraceroute and several binaries based on libparistraceroute (including paris-traceroute) thanks to dedicated packages. There are two packages listed in those repositories.
@@ -46,48 +91,6 @@ Old versions of these packages, built from a snapshot taken on June 6th 2012, ar
   * [OpenSUSE 12.1](http://download.opensuse.org/repositories/home:/joolesc/openSUSE_12.1/) 
   * [SLE 11 SP1](http://download.opensuse.org/repositories/home:/joolesc/SLE_11_SP1/)
   * [SLE 11 SP2](http://download.opensuse.org/repositories/home:/joolesc/SLE_11_SP2/)
-
-== With git ==
-
-1) Install needed packages
-
-  * Debian: run the following commands as root:
-
-```
-aptitude update
-aptitude safe-upgrade
-aptitude install autoconf git make libtool libc6-dev
-```
-
-  * Fedora: run the following commands as root:
-
-```
-yum update
-yum install -y autoconf git make libtool libc6-dev
-```
-
-2) Get the sources:
-
-```
-mkdir ~/git
-cd ~/git
-git clone https://github.com/libparistraceroute/libparistraceroute.git
-cd paris-traceroute.libparistraceroute/libparistraceroute
-```
-
-3) Compile the sources:
-
-```
-./autogen.sh
-./configure
-make
-```
-
-4) To install the library, run the following command as root:
-
-```
-make install
-```
 
 # Test the library
 
