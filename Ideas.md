@@ -10,6 +10,14 @@ If you are interested in contributing to this project, contact us by email.
 
 The libparistraceroute library is organized into a core and a set of modules. For a high level picture of how the library is organized, please see the [Overview] section. The first set of ideas concerns the core.
 
+### Support of TLV based protocols
+
+This idea (to be developped) suggests the development of helper and protocol modules based on TLV (see for instance BGP, NDN, etc.).
+
+### Probe interface
+
+This idea (to be developped) proposed to rework the probe layer by removing field structures, and replacing them with a set of accessors over the probe buffer.
+
 ### Build probes according to a set of constraints
 
 *Brief description*
