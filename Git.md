@@ -15,7 +15,7 @@ git config --global color.ui true
 # Using git with a given branch
 ## Checkout
 
-To get the sources, we refer to [Installation this page].
+To get the sources, we refer to [this page](Installation).
 
 ```
 git clone https://github.com/libparistraceroute/libparistraceroute.git
