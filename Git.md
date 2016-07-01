@@ -18,7 +18,7 @@ git config --global color.ui true
 To get the sources, we refer to [Installation this page].
 
 ```
-git clone https://code.google.com/p/paris-traceroute.libparistraceroute/
+git clone https://github.com/libparistraceroute/libparistraceroute.git
 ```
 
 So far, only the "master" branch appears. The other remote branches are currently hidden:
