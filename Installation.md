@@ -10,7 +10,7 @@ It is recommanded to use the git install to get the latest stable version of the
 ```
 aptitude update
 aptitude safe-upgrade
-aptitude install autoconf git make libtool libc6-dev
+aptitude install autoconf build-essential git libtool
 ```
 
   * Fedora: run the following commands as root:
