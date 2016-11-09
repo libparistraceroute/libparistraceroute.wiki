@@ -20,6 +20,12 @@ yum update
 yum install -y autoconf git make libtool libc6-dev
 ```
 
+  * FreeBSD: run the following commands as root:
+
+```
+pkg install automake git libtool gcc gdb
+```
+
 2) Get the sources:
 
 ```
@@ -32,6 +38,7 @@ cd ~/git/libparistraceroute
 3) Compile the sources:
 
 ```
+mkdir m4
 ./autogen.sh
 ./configure
 make
