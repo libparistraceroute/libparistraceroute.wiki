@@ -24,5 +24,5 @@ We welcome people who are enthusiastic about free, open source code development 
 *For more information, and to join us*:
   * Read our [overview of libparistraceroute](Overview)
   * Visit our [ideas page](Ideas)
-  * Write to us through the [Paris Traceroute Google Group] (mailto:paris-traceroute@googlegroups.com paris-traceroute@googlegroups.com)
+  * Write to us through the [Paris Traceroute Google Group](mailto:paris-traceroute@googlegroups.com paris-traceroute@googlegroups.com)
   * Chat with us on the #paris-traceroute IRC channel (irc.freenode.org)
