@@ -8,7 +8,7 @@
   * [Installation](Installation)
   * [Tests with fakeroute](Fakeroute)
 
-*Developing libparistraceroute*
+*Developing in libparistraceroute*
   * [Makefile](Makefile)
   * [Git](Git)
   * [Coding style](Guidelines)
