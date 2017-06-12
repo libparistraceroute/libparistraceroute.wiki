@@ -17,7 +17,7 @@
   * [Building packages](Packages)
   * [Documentation](Doxygen)
 
-*Deep in libparistraceroute*
+*Delve into libparistraceroute*
   * [MDA](MDA)
   * [Checksum](Checksum)
 
