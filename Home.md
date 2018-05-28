@@ -5,25 +5,28 @@ You can get started using the sidebar on the left side.
 
 Paris Traceroute is a fundamental upgrade to the standard Traceroute tool that exists on all of the major operating systems. Standard Traceroute was not designed to take into account the presence of load balancing routers, which are widely deployed in today’s Internet, both at the core and at its edges. As a result, standard Traceroute is not aware that there are often multiple paths between a source and a destination in the Internet: the paths will split at a load balancing router at one point along the route and then reconverge some hops later. Standard traceroute is incapable of furnishing this information to its users and instead reports what it states to be a single path but is instead a confusing mixture of pieces of multiple paths. Paris Traceroute is aware of the multiple paths and can report on any single one of them accurately, as well as on all of them.
 
-## Related work
-
-Paris-traceroute (`paris-traceroute ...` ) 
-* [Avoiding traceroute anomalies with Paris traceroute](http://ieeexplore.ieee.org/abstract/document/4261334/)
-
-MDA (aka `paris-traceroute -a mda ...`)
-* [Multipath tracing with Paris traceroute](http://ieeexplore.ieee.org/abstract/document/4261334/)
-* [Collecter un nombre inconnu de coupons (in french)](https://hal.archives-ouvertes.fr/hal-01787252)
-
-Tokyo-ping (aka `paris-ping ...`)
-* [From paris to tokyo: On the suitability of ping to measure latency](https://dl.acm.org/citation.cfm?id=2504765)
-
 ## Versions of Paris Traceroute
 
 There is two existing implementation of Paris Traceroute:
   * the new implementation written in C and based on libparistraceroute (for further details, see its [ParisTracerouteMdaFutureFeatures current status] and the [Installation](Installation),
   * the old implementation written in C++ available here: [bin](http://paris-traceroute.net/)  [src](https://code.google.com/p/paris-traceroute/source/checkout?repo=paris-traceroute-old).
 
-You are *strongly* encouraged to use the C implementation if its status fits your needs since the C++ one is *not* supported anymore.
+You are *strongly* encouraged to use the C implementation if its status fits your needs since the C++ one is *not* supported anymore. This new version provides:
+* Paris-traceroute (`paris-traceroute ...` )
+* MDA (`paris-traceroute -a mda ...`)
+* Tokyo ping (`paris-ping ...`)
+
+For further details about these tools, you could read the following articles.
+
+Paris-traceroute:
+* [Avoiding traceroute anomalies with Paris traceroute](http://ieeexplore.ieee.org/abstract/document/4261334/)
+
+MDA:
+* [Multipath tracing with Paris traceroute](http://ieeexplore.ieee.org/abstract/document/4261334/)
+* [Collecter un nombre inconnu de coupons (in french)](https://hal.archives-ouvertes.fr/hal-01787252)
+
+Tokyo-ping:
+* [From paris to tokyo: On the suitability of ping to measure latency](https://dl.acm.org/citation.cfm?id=2504765)
 
 ## Join the Paris Traceroute development team
 
