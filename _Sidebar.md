@@ -1,7 +1,7 @@
 # Index
 
 *What is libparistraceroute ?*
-  * [Overview](Overview)
+  * [Overview]()
   * [Ideas page](Ideas)
 
 *Installing paris-traceroute and libparistraceroute*
