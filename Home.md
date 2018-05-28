@@ -11,12 +11,18 @@ There is two existing implementation of Paris Traceroute:
   * the new implementation written in C and based on libparistraceroute (for further details, see its [ParisTracerouteMdaFutureFeatures current status] and the [Installation](Installation),
   * the old implementation written in C++ available here: [bin](http://paris-traceroute.net/)  [src](https://code.google.com/p/paris-traceroute/source/checkout?repo=paris-traceroute-old).
 
-You are *strongly* encouraged to use the C implementation if its status fits your needs since the C++ one is *not* supported anymore. This new version provides:
-* Paris-traceroute (`paris-traceroute ...` )
-* MDA (`paris-traceroute -a mda ...`)
-* Tokyo ping (`paris-ping ...`)
+You are *strongly* encouraged to use the C implementation if its status fits your needs since the C++ one is *not* supported anymore.
 
-For further details about these tools, you could read the following articles.
+## Tools
+
+This repository provides the implementation, built on top of `libparistraceroute`:
+* The new version of Paris-traceroute (`paris-traceroute ...` )
+* The new version of MDA (`paris-traceroute -a mda ...`)
+* An implementation of Tokyo ping (`paris-ping ...`)
+
+## References
+
+For further details about the tools provided by this repository, you could read the following articles.
 
 Paris-traceroute:
 * [Avoiding traceroute anomalies with Paris traceroute](http://ieeexplore.ieee.org/abstract/document/4261334/)
