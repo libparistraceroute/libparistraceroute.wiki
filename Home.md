@@ -8,7 +8,7 @@ Paris Traceroute is a fundamental upgrade to the standard Traceroute tool that e
 ## Versions of Paris Traceroute
 
 There is two existing implementation of Paris Traceroute:
-  * the new implementation written in C and based on `libparistraceroute`: [Installation](Installation steps),
+  * the new implementation written in C and based on `libparistraceroute`: [src](Installation) [apt](Apt)
   * the old implementation written in C++ available here: [bin](http://paris-traceroute.net/)  [src](https://code.google.com/p/paris-traceroute/source/checkout?repo=paris-traceroute-old).
 
 You are *strongly* encouraged to use the C implementation if its status fits your needs since the C++ one is *not* supported anymore.
