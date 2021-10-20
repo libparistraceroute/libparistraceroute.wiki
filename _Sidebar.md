@@ -6,7 +6,7 @@
 
 *Installing paris-traceroute and libparistraceroute*
   * [Installation](Installation)
-  * [Tests with fakeroute](Fakeroute)
+  * [Tests](Fakeroute)
 
 *Developing in libparistraceroute*
   * [Makefile](Makefile)
