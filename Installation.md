@@ -7,37 +7,37 @@ It is recommanded to use the git install to get the latest stable version of the
 
   * Debian: run the following commands as root:
 
-```
-aptitude update
-aptitude safe-upgrade
-aptitude install autoconf build-essential git libtool
+```shell
+apt update
+apt safe-upgrade
+apt install autoconf build-essential git libtool
 ```
 
   * Fedora: run the following commands as root:
 
-```
+```shell
 yum update
 yum install -y autoconf git make libtool libc6-dev
 ```
 
   * FreeBSD: run the following commands as root:
 
-```
+```shell
 pkg install automake git libtool gcc gdb
 ```
 
 2) Get the sources:
 
-```
+```shell
 mkdir ~/git
 cd ~/git
 git clone https://github.com/libparistraceroute/libparistraceroute.git
 cd ~/git/libparistraceroute
 ```
 
-3) Compile the sources:
+3) Compile the project:
 
-```
+```shell
 mkdir m4
 ./autogen.sh
 ./configure
@@ -46,44 +46,43 @@ make
 
 4) To install the library, run the following command as root:
 
-```
+```shell
 make install
 ```
 
 ## With packages
 
-You can install libparistraceroute and several binaries based on libparistraceroute (including paris-traceroute) thanks to dedicated packages. Two packages are currently available:
-* _libparistraceroute_ is just the libparistraceroute library.
-* _paris-traceroute_ contains both the library and the paris-traceroute binary that uses it.
+You may directly install `libparistraceroute` and its related binaries (e.g. `paris-traceroute`) thanks to dedicated packages:
+* `libparistraceroute` provides the core library;
+* `paris-traceroute` provides both the library and the `paris-traceroute` binary that runs on top of it.
 
 ### rpm-based distributions (Fedora, `RedHat`, Centos, etc.)
 
-We provide packages for Fedora 18/19/20 for both i386/i686 and x86_64 architectures. Due to the limited number of dependencies of libparistraceroute, these rpm should work on most rpm-based distributions, although we have not tested them yet.
+We provide packages for Fedora 18/19/20 for both i386/i686 and x86_64 architectures. Due to the limited number of dependencies of `libparistraceroute`, these `rpm` packages should work on most `rpm`-based distributions, although we have not tested them yet.
 
-You can install the libparistraceroute repository by downloading our .repo file and storing it in /etc/yum.repos.d/, then proceed to the package installation. Note that packages are not yet signed at the moment, and the yum command requires the use of the `--nogpgcheck` option.
+As explained below, you need to configure the libparistraceroute repository by downloading our `.repo` file and storing it in `/etc/yum.repos.d/`. Then, proceed to the package installation. Note that packages are not yet signed at the moment, and this is why `yum` command requires the `--nogpgcheck` option.
 
-```
+```shell
 wget http://paris-traceroute.net/downloads/packages/Fedora/libparistraceroute.repo -O /etc/yum.repos.d/libparistraceroute.repo
 yum install paris-traceroute --nogpgcheck
 ```
 
-Alternatively, you can download both packages for your architecture and run the following command (eg for x86_64):
+Alternatively, you can download both packages for your architecture and run the following command (e.g. for x86_64):
 
-```
+```shell
 rpm -i libparistraceroute-0.9-1.fc20.x86_64.rpm
 rpm -i paristraceroute-0.9-1.fc20.x86_64.rpm
 ```
 
 ### deb-based distributions (Debian, Ubuntu, etc.)
 
-Debian-based distributions (Debian 6+, `*`Ubuntu 11.04+ at least) should likewise be up shortly.
-[http://www.paris-traceroute.net/downloads/packages Download packages here]
+Debian-based distributions (Debian 6+, `*`Ubuntu 11.04+ at least) should likewise be up shortly. [http://www.paris-traceroute.net/downloads/packages](Download packages here)
 
 ### Live Packages
 
 These packages pull the latest HEAD from git and use that to build a package
-  * Arch Linux    -  [http://www.uea.ac.uk/~xqq07jnu/PKGBUILD PKGBUILD]
-  * Gentoo Linux  -  [http://www.uea.ac.uk/~xqq07jnu/paris-traceroute-9999.ebuild paris-traceroute-9999.ebuild]
+* Arch Linux    -  [http://www.uea.ac.uk/~xqq07jnu/PKGBUILD PKGBUILD]
+* Gentoo Linux  -  [http://www.uea.ac.uk/~xqq07jnu/paris-traceroute-9999.ebuild paris-traceroute-9999.ebuild]
 
 ### Older packages (obsolete)
 
