@@ -4,7 +4,7 @@ The ideas gathered in this page are a continuation from the [M-Lab GSoC ideas pa
 
 If you are interested in contributing to this project, contact us by email.
 * Jordan Augé (firstname.lastname@free.fr)
-* Marc-Olivier Buob (firstname.lastname@nokia.com)
+* Marc-Olivier Buob (firstname.lastname@nokia-bell-labs.com)
 
 ## Development of the library core
 
